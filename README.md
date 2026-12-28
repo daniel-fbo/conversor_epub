@@ -49,3 +49,9 @@ A divisão encontrada fica salva em `volumes.json`, dentro da pasta do mangá. S
 ```bash
 python -m unittest discover tests
 ```
+
+## O que aprendi
+
+- Gerar um EPUB 3 de layout fixo: metadados, sumário e empacotamento em ZIP.
+- Preparar imagens para e-ink com Pillow: tons de cinza, corte de margem e redimensionamento.
+- Dividir o processamento das páginas entre processos com `ProcessPoolExecutor`.
